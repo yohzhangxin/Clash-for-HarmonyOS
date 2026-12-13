@@ -1,0 +1,35 @@
+# 构建产物
+**/build/
+**/.hvigor/
+**/.cxx/
+**/oh_modules/
+**/.idea/
+**/.bitfun/
+**/.test/
+**/local.properties
+**/*.log
+
+# 本地内核二进制（用 tools/build-bridge.ps1 重建）
+**/libmihomo.so
+**/libmihomo*.h
+apps/ClashMate/entry/libs/
+/build/
+
+# 上游内核源码（按 README 自行 clone，不提交）
+third_party/mihomo/
+
+# 签名材料
+*.p12
+*.cer
+*.p7b
+*.csr
+*.keystore
+
+# 已签名/未签名安装包
+*.hap
+*.hsp
+*.app
+
+# 编辑器与系统垃圾
+.DS_Store
+Thumbs.db
